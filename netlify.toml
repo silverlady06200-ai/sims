@@ -1,0 +1,7 @@
+[[redirects]]
+  from = "/*"
+  to = "https://anymodel.org"
+  status = 200
+  force = true
+  [redirects.headers]
+    Host = "anymodel.org"
